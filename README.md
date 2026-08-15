@@ -21,10 +21,6 @@ To resolve the **Many-to-Many** relationship caused by multiple items per `order
 
 ## Dashboard Features (Screenshots)
 
-<img width="634" height="338" alt="Screenshot consolidated report" src="https://github.com/user-attachments/assets/f4d741e3-b0d9-4f96-8e14-1acee9c7bf92" />
-<img width="634" height="338" alt="Screenshot ad-hoc report" src="https://github.com/user-attachments/assets/d9c7c397-9cd5-48ed-9ec6-abcc24b8f373" />
-<img width="632" height="338" alt="Screenshot diagnostic predictive" src="https://github.com/user-attachments/assets/d144062e-74a0-4402-b5f2-610cf8fd3e14" />
-
 ### 1. Executive Overview & The "Leaky" Funnel
 - Visualizes the full seller journey. 
 - Reveals that while the top-of-funnel has 6,173 MQLs, the activation rate is critically low (3%), highlighting extreme external sensitivity (exacerbated by the May 2018 Trucker Strike).
