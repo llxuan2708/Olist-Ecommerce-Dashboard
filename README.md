@@ -19,7 +19,7 @@ Five datasets were integrated to create a unified view of the seller journey fro
 **Advanced Modeling Technique:** 
 To resolve the **Many-to-Many** relationship caused by multiple items per `order_id` (which caused double-counting of revenue), I created a **`Unique_Orders` Bridge Table**. This transforms the complex M:M relationship into three manageable 1:Many relationships, ensuring a single review score correctly filters all items in that transaction without inflating metrics.
 
-## Dashboard Features (Screenshots)
+## Dashboard Features
 
 ### 1. Executive Overview & The "Leaky" Funnel
 - Visualizes the full seller journey. 
