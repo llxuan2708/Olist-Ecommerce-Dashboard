@@ -57,7 +57,7 @@ To resolve the **Many-to-Many** relationship caused by multiple items per `order
 - **Advanced Analytics:** Built-in regression for forecasting, scatter plots for threshold detection, word clouds for text sentiment.
 
 ## Repository Structure
-- `screenshots`: Contains all dashboard preview images.
+- `Screenshots`: Dashboard preview images.
 - `README.md`: Project overview, methodology, and key insights.
 
 ---
